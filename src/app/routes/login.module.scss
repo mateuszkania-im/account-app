@@ -1,0 +1,18 @@
+.below {
+  block-size: 0;
+}
+
+.notice {
+  margin: var(--space-5) 0 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--success-line);
+  border-radius: var(--radius);
+  background: var(--success-surface);
+  color: var(--success);
+  font-weight: 500;
+
+  &::before {
+    content: '✓' / '';
+    margin-inline-end: var(--space-2);
+  }
+}

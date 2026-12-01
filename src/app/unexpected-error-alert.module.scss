@@ -1,0 +1,28 @@
+.box {
+  display: grid;
+  gap: var(--space-3);
+  margin-block-end: var(--space-6);
+  padding: var(--space-4);
+  border: 1px solid var(--danger-line);
+  border-radius: 1rem;
+  background: var(--danger-surface);
+  color: var(--danger);
+  font-weight: 500;
+  animation: var(--reveal);
+
+  p {
+    margin: 0;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+
+  button {
+    flex: 1 1 8rem;
+    inline-size: auto;
+    min-block-size: 2.5rem;
+  }
+}

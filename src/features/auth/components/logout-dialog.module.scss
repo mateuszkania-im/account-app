@@ -1,0 +1,33 @@
+.dialog {
+  inline-size: min(25rem, 100% - 2 * var(--gutter));
+  padding: var(--space-6) min(var(--gutter), 5vw) var(--gutter);
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+  background: var(--field);
+  color: var(--text);
+  text-align: center;
+
+  &[open] {
+    animation: var(--reveal);
+  }
+
+  &::backdrop {
+    background: rgb(4 6 15 / 75%);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.375rem;
+    line-height: 1.25;
+  }
+
+  p {
+    margin: var(--space-3) 0 var(--space-6);
+    color: var(--muted);
+  }
+}
+
+.actions {
+  display: grid;
+  gap: var(--space-3);
+}

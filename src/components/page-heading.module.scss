@@ -1,0 +1,11 @@
+.heading {
+  margin-block-end: var(--space-6);
+  text-align: center;
+
+  p {
+    margin: var(--space-3) 0 0;
+    color: var(--muted);
+    font-size: var(--size-l);
+    text-wrap: balance;
+  }
+}

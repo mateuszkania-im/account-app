@@ -1,0 +1,43 @@
+.value {
+  display: block;
+  inline-size: 100%;
+  min-block-size: var(--control);
+  padding: 0.8125rem var(--space-5);
+  border: 1px solid #232c47;
+  border-radius: var(--pill);
+  background: var(--field-quiet);
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  resize: none;
+  field-sizing: content;
+  hyphens: manual;
+}
+
+.missing {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.loading {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block: 35%;
+    inset-inline-start: var(--space-5);
+    inline-size: 45%;
+    border-radius: 1rem;
+    border-block-end: 1px solid transparent;
+    background: var(--line);
+    opacity: 0;
+    animation: appear 150ms 500ms forwards;
+  }
+}
+
+@keyframes appear {
+  to {
+    opacity: 1;
+  }
+}

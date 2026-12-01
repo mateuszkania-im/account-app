@@ -1,0 +1,50 @@
+.button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  inline-size: 100%;
+  min-block-size: var(--control);
+  padding: var(--space-2) min(var(--space-5), 4vw);
+  border: 1px solid transparent;
+  border-radius: var(--pill);
+  font: inherit;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition:
+    border-color 200ms,
+    background-color 200ms,
+    background-position 500ms var(--ease),
+    transform 200ms var(--ease);
+
+  &:active:not([aria-disabled='true']) {
+    transform: scale(0.98);
+  }
+
+  &[aria-disabled='true'] {
+    cursor: progress;
+    opacity: 0.75;
+  }
+}
+
+.primary {
+  background: var(--action) 0 / 160% border-box;
+  color: var(--action-text);
+
+  &:hover:not([aria-disabled='true']) {
+    background-position: 100% 0;
+  }
+}
+
+.secondary {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--text);
+
+  &:hover {
+    border-color: var(--text);
+    background-color: rgb(255 255 255 / 6%);
+  }
+}

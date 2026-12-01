@@ -1,0 +1,34 @@
+.header,
+.main {
+  padding-inline: max(var(--gutter), env(safe-area-inset-left))
+    max(var(--gutter), env(safe-area-inset-right));
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100dvh;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  padding-block: var(--space-4);
+}
+
+.main {
+  inline-size: 100%;
+  max-inline-size: calc(25rem + 2 * var(--gutter));
+  margin: auto;
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.entering {
+  > * {
+    animation: var(--enter);
+  }
+
+  > hgroup {
+    animation-delay: 0ms;
+  }
+}

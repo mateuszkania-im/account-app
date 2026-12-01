@@ -1,0 +1,16 @@
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--control);
+  padding-inline: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 200ms;
+
+  &:hover {
+    border-color: var(--text);
+  }
+}

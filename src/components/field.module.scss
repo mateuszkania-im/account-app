@@ -1,0 +1,10 @@
+.field {
+  margin-block-end: var(--space-5);
+
+  label {
+    display: block;
+    margin-block-end: var(--space-2);
+    font-size: var(--size-s);
+    font-weight: 600;
+  }
+}

@@ -1,0 +1,11 @@
+.retry {
+  margin-block-end: var(--space-3);
+}
+
+.hint {
+  margin: 0 0 var(--space-5);
+  color: var(--muted);
+  font-size: var(--size-s);
+  text-align: center;
+  text-wrap: balance;
+}

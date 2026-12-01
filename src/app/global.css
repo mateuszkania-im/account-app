@@ -1,0 +1,122 @@
+@import '@fontsource-variable/hanken-grotesk/wght.css';
+
+:root {
+  --night: #04060f;
+  --field: #11172a;
+  --field-quiet: #0d1222;
+  --text: #fff;
+  --muted: #b4c0da;
+  --line: #66759b;
+  --focus: #9adcff;
+  --danger: #ffa3ac;
+  --danger-line: #8d3f4c;
+  --danger-surface: #2b1019;
+  --success: #8ff0d0;
+  --success-line: #2c7a66;
+  --success-surface: #07231f;
+  --action: linear-gradient(90deg, #6f9bff, #a9ecf4 55%, #5fe0ff);
+  --action-text: #04122e;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 2rem;
+  --space-7: 5rem;
+  --gutter: var(--space-5);
+  --control: 3.25rem;
+  --radius: 1rem;
+  --pill: 1.75rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --enter: enter 450ms var(--ease) 60ms backwards;
+  --reveal: reveal 250ms var(--ease);
+  --size-l: 1.0625rem;
+  --size-s: 0.9375rem;
+  --size-xl: clamp(2rem, 1.6rem + 1.6vw, 2.5rem);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(44rem 20rem at 50% -6rem, #244f98, transparent 75%),
+    radial-gradient(70rem 38rem at 50% -9rem, #1238c4, transparent 72%),
+    radial-gradient(30rem 26rem at 12% 112%, #0a1c66, transparent 70%);
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-0.375rem);
+  }
+}
+
+@media (max-width: 24rem) {
+  body {
+    hyphens: auto;
+  }
+}
+
+h1 {
+  margin: 0;
+  font-size: var(--size-xl);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+h1:focus {
+  outline: none;
+}
+
+a,
+button,
+input {
+  touch-action: manipulation;
+}
+
+a {
+  color: inherit;
+  font-weight: 600;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0ms !important;
+    animation-duration: 1ms !important;
+    transition: none !important;
+  }
+}

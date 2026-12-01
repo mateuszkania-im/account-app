@@ -1,0 +1,55 @@
+{
+  "plugins": ["typescript", "react", "jsx-a11y", "vitest", "import"],
+  "categories": { "correctness": "error", "suspicious": "error" },
+  "rules": {
+    "typescript/no-explicit-any": "error",
+    "typescript/no-unsafe-argument": "error",
+    "typescript/no-unsafe-assignment": "error",
+    "typescript/no-unsafe-call": "error",
+    "typescript/no-unsafe-member-access": "error",
+    "typescript/no-unsafe-return": "error",
+    "typescript/no-misused-promises": ["error", { "checksVoidReturn": { "attributes": false } }],
+    "typescript/consistent-type-imports": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/switch-exhaustiveness-check": [
+      "error",
+      { "considerDefaultExhaustiveForUnions": true }
+    ],
+    "react/react-in-jsx-scope": "off",
+    "react/rules-of-hooks": "error",
+    "import/no-unassigned-import": "off",
+    "jsx-a11y/prefer-tag-over-role": "off"
+  },
+  "overrides": [
+    {
+      "files": ["**/*.test.{ts,tsx}", "src/testing/**", "e2e/**"],
+      "rules": {
+        "typescript/no-unsafe-argument": "off",
+        "typescript/no-unsafe-assignment": "off",
+        "typescript/no-unsafe-call": "off",
+        "typescript/no-unsafe-member-access": "off",
+        "typescript/no-unsafe-return": "off"
+      }
+    },
+    { "files": ["src/testing/setup.ts"], "rules": { "vitest/no-standalone-expect": "off" } },
+    {
+      "files": ["src/components/**", "src/lib/**"],
+      "rules": {
+        "no-restricted-imports": ["error", { "patterns": ["**/app/**", "**/features/**"] }]
+      }
+    },
+    {
+      "files": ["src/features/auth/**"],
+      "rules": {
+        "no-restricted-imports": ["error", { "patterns": ["**/app/**", "**/account/**"] }]
+      }
+    },
+    {
+      "files": ["src/features/account/**"],
+      "rules": {
+        "no-restricted-imports": ["error", { "patterns": ["**/app/**", "**/auth/**"] }]
+      }
+    }
+  ],
+  "ignorePatterns": ["dist", "src/lib/graphql.generated.ts"]
+}
